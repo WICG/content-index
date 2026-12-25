@@ -357,6 +357,7 @@ interface ContentIndex {
         [=context object=]'s [=relevant settings object=]'s [=API base URL=].
 
         Note: A new [=/service worker registration=] might be introduced later with a narrower scope.   
+    1. If |launchURL| is failure, [=reject=] |promise| with a {{TypeError}} and abort these steps.
     1. Let |matchedRegistration| be the result of running  [=Match Service Worker Registration=] algorithm with
         |launchURL| as its argument.
     1. If |matchedRegistration| is not equal to |registration|, [=reject=] |promise| with a {{TypeError}} and abort
