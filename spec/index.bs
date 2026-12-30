@@ -436,7 +436,6 @@ interface ContentIndex {
 
 </div>
 
-</div>
 
 ## {{ContentIndexEvent}} ## {#content-index-event}
 
