@@ -59,7 +59,7 @@ Introduction {#intro}
 
 High quality offline-enabled web content is not easily discoverable by users right now. Users would have to know which
 websites work offline, or they would need to have an installed PWA, to be able to browse through content while offline.
-This is not a great user experience as there no entry points to discover available content. To address this, the spec
+This is not a great user experience as there are no entry points to discover available content. To address this, the spec
 covers a new API which allows developers to tell the browser about their specific content.
 
 The content index allows websites to register their offline enabled content with the browser. The browser can then
